@@ -5,6 +5,9 @@ Reusable agent skills for use with [incus-spawn (`isx`)](https://github.com/Sann
 ## Available skills
 
 - `codebase-audit` — Structured efficiency, reliability, concurrency, and build/runtime audit executed in two phases (correctness & clear wins first, benchmark-driven trade-offs second).
+- `openjdk-configure` — Configure and build OpenJDK in `~/jdk` (or another JDK checkout) — release or fastdebug, wiring in `jtreg`, `gtest`, `jmh`, Capstone, and `ccache`.
+- `openjdk-test` — Run OpenJDK tests (`tier1`, `jtreg`, HotSpot `gtest`), in-tree JMH microbenchmarks (`micro:`), and Capstone JIT disassembly (`-XX:+PrintAssembly`).
+- `openjdk-contribute` — Prepare an OpenJDK contribution with Skara (`git jcheck`, `git webrev`, `git pr`, `git defpath`, `git sync`).
 
 ## Using in an `isx` template
 
